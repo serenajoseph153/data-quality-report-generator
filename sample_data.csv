@@ -1,0 +1,11 @@
+order_id,customer_name,email,order_date,product,quantity,revenue,region
+1001,Ravi Kumar,ravi@email.com,2024-01-05,Laptop,1,75000,South
+1002,Priya Nair, priya@email.com,2024-01-07,Phone,2,30000,South
+1003,Arjun Menon,arjun@email.com,2024-01-10,Laptop,1,75000,North
+1004,,sanjay@email.com,2024-01-12,Tablet,3,45000,West
+1005,Deepa Pillai,deepa@email.com,2024-01-15,Phone,1,15000,South
+1006,Rahul Sharma,rahul@email.com,2024-01-18,Laptop,2,150000,North
+1007,Kiran Reddy,,2024-02-03,Phone,5,75000,South
+1008,Anil Kumar,anil@email.com,,Laptop,1,75000,South
+1009,Manohar Singh,manohar@email.com,2024-03-10,Laptop,1,-75000,North
+1010,Geeta Iyer,geeta@email.com,2024-03-18,Laptop,10,750000,West

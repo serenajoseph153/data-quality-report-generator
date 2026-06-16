@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "rows": 10,
+    "columns": 8,
+    "analyzed_at": "2026-06-16 10:58"
+  },
+  "columns": {
+    "order_id": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 10,
+      "type": "numeric",
+      "min": 1001.0,
+      "max": 1010.0,
+      "mean": 1005.5,
+      "outlier_count": 0,
+      "negative_count": 0
+    },
+    "customer_name": {
+      "null_count": 1,
+      "null_pct": 10.0,
+      "unique_count": 9,
+      "type": "text",
+      "whitespace_issues": 0,
+      "top_values": {
+        "Ravi Kumar": 1,
+        "Priya Nair": 1,
+        "Arjun Menon": 1
+      }
+    },
+    "email": {
+      "null_count": 1,
+      "null_pct": 10.0,
+      "unique_count": 9,
+      "type": "text",
+      "whitespace_issues": 1,
+      "top_values": {
+        "ravi@email.com": 1,
+        " priya@email.com": 1,
+        "arjun@email.com": 1
+      }
+    },
+    "order_date": {
+      "null_count": 1,
+      "null_pct": 10.0,
+      "unique_count": 9,
+      "type": "text",
+      "whitespace_issues": 0,
+      "top_values": {
+        "2024-01-05": 1,
+        "2024-01-07": 1,
+        "2024-01-10": 1
+      }
+    },
+    "product": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 3,
+      "type": "text",
+      "whitespace_issues": 0,
+      "top_values": {
+        "Laptop": 6,
+        "Phone": 3,
+        "Tablet": 1
+      }
+    },
+    "quantity": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 5,
+      "type": "numeric",
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 2.7,
+      "outlier_count": 1,
+      "negative_count": 0
+    },
+    "revenue": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 7,
+      "type": "numeric",
+      "min": -75000.0,
+      "max": 750000.0,
+      "mean": 121500.0,
+      "outlier_count": 3,
+      "negative_count": 1
+    },
+    "region": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 3,
+      "type": "text",
+      "whitespace_issues": 0,
+      "top_values": {
+        "South": 5,
+        "North": 3,
+        "West": 2
+      }
+    }
+  }
+}
